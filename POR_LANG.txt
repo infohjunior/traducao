@@ -1,4 +1,5 @@
 H Meter=Horimetro
+SET=SELECIONAR
 pulse=Pulsos
 Pulse=Pulsos
 Out1=Saida1
@@ -1594,7 +1595,7 @@ Continuous Scan(4037)=Busca constante(4037)
 BDA Report Enabled(4025)=Relatorio BDA(4025)
 BDA RPT BLE SCAN TIME(Sec.)(4012)=Tempo de Busca BLE no BDA(Sec.)(4012)
 BDA sync number with STT in park mode(4026)=Frequencia do BDA Ign OFF(4026)
-BDA sync number with STT in drive (idle / speed) mode(4027)=Frequencia do BDA Ign ON(4027)
+BDA sync number with STT in drive mode(4027)=Frequencia do BDA Ign ON(4027)
 BDA sync number with STT in tow mode(4030)=Frequencia do BDA Modo Reboque(4030)
 Enable Register BDA(4065)=Registro BDA(4065)
 Custom ID 1 (For BDA)(4090)=ID 1 para BDA(4090)
@@ -1671,3 +1672,8 @@ Module LBS Server=LBS Integrado
 MCU Update=99 Atualizar MCU
 MCU Update(9900)=Atualizar MCU(9900)
 Cool off mode duration(Min.)(1634)=Tempo do Modo Resfriamento(min)(1634)
+
+#Traducao Ble
+Minew Panic Timeout [sec](2636)=Tempo limite de panico do Minew[seg](2636)
+BT13 FindMy OUT Delay [sec](2637)=Atraso de saida do FindMy BT13[seg](2637)
+BLE Version=BLE
