@@ -1675,5 +1675,9 @@ Cool off mode duration(Min.)(1634)=Tempo do Modo Resfriamento(min)(1634)
 
 #Traducao Ble
 Minew Panic Timeout [sec](2636)=Tempo limite de panico do Minew[seg](2636)
-BT13 FindMy OUT Delay [sec](2637)=Atraso de saida do FindMy BT13[seg](2637)
-BLE Version=BLE
+BT13 FindMy OUT Delay [sec](2637)=Atraso para alerta de ausencia da Tag[seg](2637)
+BLE Version=Versao BLE
+BT13 FindMy Output=Saida(ao usar o Tag)
+MAC address=Endereco MAC
+OUTPUT1 + OUTPUT2=Saida1 e Saida2
+ID (MAC address)=Endereco MAC ou ID
